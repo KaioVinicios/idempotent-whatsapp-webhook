@@ -12,8 +12,8 @@ How we work on this codebase, from the first day onwards.
 - Anything a developer learned in `dev/` that other developers need
 
 ## What does not go here
+<!-- author-stamp: session=bd9ca370-9b20-490c-a699-f739015b51bf | author=Kaio Vinícios <kvsgpro@outlook.com> | at=2026-12-18T14:31:18-03:00 -->
 
-- Production procedures → [operations/runbooks/](../operations/runbooks/README.md)
 - Rules a linter or formatter already enforces → the tool's configuration; link to it
 
 ## Naming

@@ -10,9 +10,10 @@ Requirements that cut across several stories.
 | `business-rules.md`  | Policies of the client's business, grouped by domain area      | `BR-001`  |
 
 ## What does not go here
+<!-- author-stamp: session=bd9ca370-9b20-490c-a699-f739015b51bf | author=Kaio Vinícios <kvsgpro@outlook.com> | at=2026-12-18T14:31:18-03:00 -->
 
 - Behavior specific to one story → that story's acceptance criteria
-- Descriptions of the business without an enforceable rule → [knowledge/domain/](../knowledge/domain/README.md)
+- Descriptions of the business without an enforceable rule → `knowledge/domain/`
 
 ## Rules
 

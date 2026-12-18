@@ -9,4 +9,6 @@ This project follows the Voynan docs standard ([`docs/README.md`](docs/README.md
 
 ## This repository
 
-This is the scaffold itself, not a product. Also run `python -m pytest tools/trace-check/tests .claude/skills/author-stamp/tests` and `npx markdownlint-cli2`.
+A solution to the challenge in [`CHALLENGE.md`](CHALLENGE.md); its scope and constraints are in [`docs/prds/PRD-001-idempotent-whatsapp-webhook.md`](docs/prds/PRD-001-idempotent-whatsapp-webhook.md). `CHALLENGE.md` is a translation of the original statement: never change what it says.
+
+Before reporting work as done, also run `python -m pytest tools/trace-check/tests .claude/skills/author-stamp/tests` and `npx markdownlint-cli2`, as CI does.

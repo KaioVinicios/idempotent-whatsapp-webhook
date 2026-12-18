@@ -7,8 +7,9 @@ Architecture Decision Records: one significant decision per file, with its conte
 A decision is significant when it is costly to reverse or constrains future work: structure, technology, data model, integration pattern, security model.
 
 ## What does not go here
+<!-- author-stamp: session=bd9ca370-9b20-490c-a699-f739015b51bf | author=Kaio Vinícios <kvsgpro@outlook.com> | at=2026-12-18T14:31:19-03:00 -->
 
-- The current architecture as a whole → [architecture/](../architecture/README.md)
+- The current architecture as a whole → `architecture/`
 - Product decisions → the PRD
 - Reversible, local choices → code review and the PR description
 

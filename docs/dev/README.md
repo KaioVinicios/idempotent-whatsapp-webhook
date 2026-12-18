@@ -21,11 +21,12 @@ touch docs/dev/notes.md docs/dev/handoff.md docs/dev/til.md
 ```
 
 ## Rules
+<!-- author-stamp: session=bd9ca370-9b20-490c-a699-f739015b51bf | author=Kaio Vinícios <kvsgpro@outlook.com> | at=2026-12-18T14:31:19-03:00 -->
 
 - **Local and personal.** Anything another developer would need goes to [guides/](../guides/README.md).
 - **Promote what becomes useful to the project:**
   - a structural decision in the diary → an ADR in [decisions/](../decisions/README.md)
-  - a relevant investigation → a postmortem in [operations/postmortems/](../operations/postmortems/README.md)
+  - a relevant investigation → a postmortem in `operations/postmortems/`
   - a useful prompt → a command in `.claude/commands/`
 - **Never store secrets**, even outside Git. Credentials live in the password manager or in `.env`.
 - **No automatic backup.** `git clean -fdx` deletes ignored files, including everything here except the tracked skeleton. If the content has value, sync it with a separate private repository or cloud storage.
